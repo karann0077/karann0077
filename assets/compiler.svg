@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="228" viewBox="0 0 590 228" role="img" aria-label="Karan Raj portfolio graphic"><defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1423"/><stop offset=".55" stop-color="#0A1120"/><stop offset="1" stop-color="#111B2B"/></linearGradient>
+ <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#182941"/><stop offset="1" stop-color="#10192A"/></linearGradient>
+ <radialGradient id="halo"><stop offset="0" stop-color="#A892FC" stop-opacity=".24"/><stop offset="1" stop-color="#A892FC" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#6F829E" opacity=".12"/></pattern>
+ <style>text{font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}</style>
+</defs>
+ <rect x="1" y="1" width="588" height="226" rx="22" fill="url(#bg)" stroke="#2A3B55" stroke-width="2"/>
+ <rect x="2" y="2" width="586" height="224" rx="22" fill="url(#dots)" opacity=".9"/>
+<ellipse cx="495" cy="106" rx="185" ry="155" fill="url(#halo)"/>
+<rect x="28" y="26" width="4" height="173" rx="2" fill="#B29AFF"/><text x="49" y="46" font-size="10.5" font-weight="700" fill="#BBA6FF" letter-spacing="1.35" >03 / LOW-LEVEL ENGINEERING</text><text x="47" y="88" font-size="30" font-weight="800" fill="#F1F6FD" letter-spacing="-0.8" >C-to-X86 Compiler</text><text x="49" y="120" font-size="14.5" font-weight="400" fill="#B3C3D8" letter-spacing="0" >From source code to x86-64 assembly.</text><rect x="49" y="174" width="78" height="26" rx="13" fill="#BBA6FF" fill-opacity=".10" stroke="#BBA6FF" stroke-opacity=".32"/><text x="61" y="191.5" font-size="11.5" font-weight="600" fill="#BBA6FF" letter-spacing="0.35" >C++20</text><rect x="139" y="174" width="160" height="26" rx="13" fill="#BBA6FF" fill-opacity=".10" stroke="#BBA6FF" stroke-opacity=".32"/><text x="151" y="191.5" font-size="11.5" font-weight="600" fill="#BBA6FF" letter-spacing="0.35" >IR + OPTIMIZATION</text><rect x="341" y="36" width="221" height="157" rx="12" fill="#0B1422" stroke="#554C7F" stroke-width="1.4"/>
+<rect x="354" y="49" width="194" height="31" rx="7" fill="#24203C" stroke="#695A9F"/>
+<rect x="354" y="98" width="91" height="31" rx="7" fill="#24203C" stroke="#695A9F"/>
+<rect x="457" y="98" width="91" height="31" rx="7" fill="#24203C" stroke="#695A9F"/>
+<rect x="354" y="147" width="194" height="31" rx="7" fill="#1F2D3B" stroke="#75C8D8"/>
+<path d="M450 80 V90 M450 90 H400 V98 M450 90 H502 V98 M400 129 V139 H450 V147 M502 129 V139 H450" fill="none" stroke="#A99EE0" stroke-width="1.7"/>
+<path d="M446 143 L450 148 L454 143" fill="none" stroke="#A99EE0" stroke-width="1.7"/>
+<text x="451" y="69" font-size="12" font-weight="700" fill="#DACFFF" letter-spacing="0.8" text-anchor="middle">SOURCE</text><text x="400" y="118" font-size="12" font-weight="700" fill="#DACFFF" letter-spacing="0.6" text-anchor="middle">AST</text><text x="502" y="118" font-size="12" font-weight="700" fill="#DACFFF" letter-spacing="0.6" text-anchor="middle">IR</text><text x="450" y="167" font-size="13" font-weight="700" fill="#78DFE4" letter-spacing="0.7" text-anchor="middle">x86-64</text>
+</svg>
