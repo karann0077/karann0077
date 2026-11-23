@@ -1,209 +1,96 @@
+<!-- Premium profile README | Karan Raj | github.com/karann0077 -->
+
 <div align="center">
-
-<!-- Animated Typing Header -->
-<a href="https://github.com/karann0077">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Karan+Raj+%F0%9F%91%8B" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Subtitle -->
-<p>
-  <img src="https://img.shields.io/badge/IIIT%20Allahabad-3rd%20Year%20B.Tech-61DAFB?style=flat-square&labelColor=0D1117"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Hackathon-Builder-DDB80F?style=flat-square&labelColor=0D1117"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Open%20To-Collaborate-4CAF50?style=flat-square&labelColor=0D1117"/>
-</p>
-
-<!-- Social Links -->
-<p>
-  <a href="https://www.linkedin.com/in/karann0077/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="mailto:rajkaran3765@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/karann0077">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  &nbsp;
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=karann0077.karann0077&style=for-the-badge&color=61dafb"/>
-</p>
-
+  <img src="./assets/hero.svg" width="100%" alt="Karan Raj — Software Engineering, Machine Learning and Systems" />
+  <br />
+  <br />
+  <a href="https://www.linkedin.com/in/karann0077/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=182337" alt="LinkedIn" /></a>
+  <a href="mailto:rajkaran3765@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-6FE2DE?style=flat-square&logo=gmail&logoColor=white&labelColor=182337" alt="Email" /></a>
+  <a href="https://github.com/karann0077?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All%20repositories-D1DAE8?style=flat-square&logo=github&logoColor=white&labelColor=182337" alt="All repositories" /></a>
 </div>
 
----
+<!-- Put the work first. -->
 
-<img align="right" width="360" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnR0dWk2ZHRlMHNkc3Jtb3BqcXA0bzV2bGpvanV6Nmx6b3Y4Nno0ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" />
+## Selected work
 
-### 💡 About Me
+*Five projects that reflect how I approach problems: from modeling and architecture to working software.*
 
-I build **practical tools that solve real problems** — web apps, ML/AI prototypes, and developer tooling.
-
--  Currently focused on **Python (ML)** + **React / Node** stacks
--  Exploring **model explainability** techniques for CV models
--  Love building small utilities that **automate repetitive tasks**
--  Prefer **clean, maintainable code** and readable documentation
--  **Specialist** on Codeforces · **4★** on CodeChef
--  **Global Rank 1918** in Meta Hacker Cup
--  **Top 0.7%** in JEE-MAIN out of 16 million students
-
-<br clear="right"/>
-
----
-
-## 📊 GitHub Stats & Activity
-
-<div align="center">
-
-<a href="https://git.io/streak-stats">
-  <img width="49%" src="http://github-readme-streak-stats.herokuapp.com?user=karann0077&theme=react&border=61DAFB&fire=DDB80F&ring=61DAFB&currStreakLabel=61DAFB" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=karann0077&show_icons=true&theme=react&border_color=61dafb&include_all_commits=true&hide_border=false&bg_color=0D1117" />
+<a href="https://github.com/karann0077/PRAVEG">
+  <img src="./assets/praveg.svg" width="100%" alt="PRAVEG — predictive parking and traffic enforcement intelligence" />
 </a>
 
-<br/><br/>
+**PRAVEG** — A geospatial decision-support system that predicts parking violations, estimates their road-level impact, and ranks enforcement priorities. Built with LightGBM, CatBoost, SHAP, FastAPI and a map-first Next.js interface.
 
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=karann0077&theme=react-dark&bg_color=0D1117&color=61DAFB&line=61DAFB&point=DDB80F&hide_border=true" />
-</a>
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Web Technologies**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-**ML & Libraries**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
----
-
-## 🔎 Featured Projects
-
-<div align="center">
+[**Explore code**](https://github.com/karann0077/PRAVEG) · [**Live experience**](https://praveg.vercel.app/)
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center"> Collaboard</h3>
-      <p align="center">
-        <a href="https://github.com/karann0077/collaboard">
-          <img src="https://img.shields.io/badge/View%20Repo-61DAFB?style=for-the-badge&logo=github&logoColor=black"/>
-        </a>
-      </p>
-      <p align="center">Real-Time Collaborative Whiteboard Platform built for seamless multi-user canvas collaboration.</p>
+      <a href="https://github.com/karann0077/collaboard"><img src="./assets/collaboard.svg" width="100%" alt="Collaboard — real-time collaborative whiteboard" /></a>
+      <p><strong>Collaboard</strong> — A real-time collaborative canvas with live cursors, room sessions, durable events and actor-scoped undo/redo.</p>
+      <p><code>React</code> <code>Socket.IO</code> <code>PostgreSQL</code> <code>Redis</code></p>
+      <p><a href="https://github.com/karann0077/collaboard"><strong>Source</strong></a> &nbsp;·&nbsp; <a href="https://collaboard-delta.vercel.app/"><strong>Live demo</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"> Smart Attendance</h3>
-       <p align="center">
- <a href="https://github.com/karann0077/collaboard">
-          <img src="https://img.shields.io/badge/View%20Repo-61DAFB?style=for-the-badge&logo=github&logoColor=black"/>
-        </a>
-       </p>
-      <p align="center">Webcam-triggered face recognition attendance with per-date Excel storage and passive blink-liveness check.</p>
+      <a href="https://github.com/karann0077/C-to-X86-Compiler"><img src="./assets/compiler.svg" width="100%" alt="C-to-X86-Compiler — modular multi-pass compiler" /></a>
+      <p><strong>C-to-X86-Compiler</strong> — A multi-pass compiler for a C++20 subset, with parsing, semantic analysis, intermediate representation, optimization and x86-64 code generation.</p>
+      <p><code>C++</code> <code>Compilers</code> <code>IR</code> <code>x86-64</code></p>
+      <p><a href="https://github.com/karann0077/C-to-X86-Compiler"><strong>Explore compiler</strong></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center"> PRAVEG </h3>
-      <p align="center">
-        <a href="https://github.com/karann0077/PRAVEG">
-          <img src="https://img.shields.io/badge/View%20Repo-61DAFB?style=for-the-badge&logo=github&logoColor=black"/>
-        </a>
-      </p>
-      <p align="center">Predictive Routing and Violation Enforcement Grid.</p>
+      <a href="https://github.com/karann0077/Ayuvan-AI"><img src="./assets/ayuvan.svg" width="100%" alt="AYUVAN AI — healthcare intake and continuity prototype" /></a>
+      <p><strong>AYUVAN AI</strong> — A healthcare continuity project combining WhatsApp-based symptom intake, longitudinal records and explainable safety checks. Clinical pathways are still under validation.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>WhatsApp API</code></p>
+      <p><a href="https://github.com/karann0077/Ayuvan-AI"><strong>Explore project</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">codEase</h3>
-      <p align="center">
-        <a href="https://github.com/karann0077/codEase">
-          <img src="https://img.shields.io/badge/View%20Repo-61DAFB?style=for-the-badge&logo=github&logoColor=black"/>
-        </a>
-      </p>
-      <p align="center">AI-powered developer assistant for learning repo internals, debugging, documentation, and patch generation.</p>
+      <a href="https://github.com/karann0077/codEase"><img src="./assets/codease.svg" width="100%" alt="codEase — repository-aware AI developer assistant" /></a>
+      <p><strong>codEase</strong> — A repository-aware AI developer assistant for codebase Q&amp;A, debugging and documentation, using retrieval to ground answers in source files.</p>
+      <p><code>Python</code> <code>RAG</code> <code>FAISS</code> <code>Groq</code></p>
+      <p><a href="https://github.com/karann0077/codEase"><strong>Source</strong></a> &nbsp;·&nbsp; <a href="https://cod-ease.vercel.app/"><strong>Live demo</strong></a></p>
     </td>
   </tr>
 </table>
 
-</div>
+## About
+
+I'm a **third-year B.Tech student at IIIT Allahabad (ECE)** who enjoys moving between machine learning, full-stack engineering and lower-level systems. I like projects where the hard part is not only the algorithm, but making the whole system useful, understandable and reliable.
+
+- **Currently exploring:** context-aware AI, model explainability and practical ML systems.
+- **My engineering style:** design clearly, test assumptions and build things people can use.
+- **Open to:** impactful projects, hackathons and thoughtful technical collaborations.
+
+## Tools I work with
+
+| Area | Technologies |
+| :-- | :-- |
+| **Languages** | Python · C++ · C · JavaScript · Java |
+| **Web & APIs** | React · Next.js · Node.js · Express · Flask · FastAPI |
+| **ML & data** | NumPy · Pandas · OpenCV · LightGBM · CatBoost |
+| **Infrastructure** | PostgreSQL · Redis · Git · Docker · Linux |
+
+## Beyond projects
+
+| Competitive programming | Highlights |
+| :-- | :-- |
+| **Codeforces / CodeChef** | Specialist on Codeforces · 4★ on CodeChef |
+| **Meta Hacker Cup** | Global rank **1918** |
+| **JEE Main** | Top **0.7%** |
+
+<details>
+  <summary><strong>GitHub activity</strong></summary>
+  <br />
+  <div align="center">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=karann0077&theme=react-dark&bg_color=0D1423&color=6CE3DF&line=6CE3DF&point=F1C47D&area=true&hide_border=true" width="100%" alt="GitHub contribution activity" />
+  </div>
+</details>
 
 ---
-
-##  Achievements
 
 <div align="center">
-
-|  Achievement |  Detail |
-|---|---|
-|  Competitive Programming | **Specialist** on Codeforces · **4★** on CodeChef |
-|  Meta Hacker Cup | **Global Rank 1918** |
-|  JEE-MAIN | **Top 0.7%** out of 16 million students |
-
-</div>
-
----
-
-## 🎓 Education
-
-<div align="center">
-  <img src="https://img.shields.io/badge/B.Tech%202nd%20Year-IIIT%20Allahabad-61DAFB?style=for-the-badge&labelColor=0D1117&logo=graduation-cap"/>
-</div>
-
----
-
-<div align="center">
-
-###  Fun Facts
-
-🔧 I enjoy building small utilities that **automate repetitive tasks**
-&nbsp;·&nbsp;
-I prefer **clean, maintainable code** and readable documentation
-&nbsp;·&nbsp;
- Currently exploring **model explainability** techniques for CV models
-
-<br/>
-
----
-
-*"Build things. Break things. Learn everything."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=61DAFB&height=100&section=footer&text=&fontSize=0"/>
-
+  <sub>Build thoughtfully. Keep learning. Ship what matters.</sub>
+  <br />
+  <sub><a href="https://github.com/karann0077">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/karann0077/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:rajkaran3765@gmail.com">Email</a></sub>
 </div>
